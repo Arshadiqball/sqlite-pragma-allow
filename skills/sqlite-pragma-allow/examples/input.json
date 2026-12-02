@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "journal_mode",
+    "foreign_keys",
+    "busy_timeout"
+  ],
+  "used": [
+    "foreign_keys",
+    "busy_timeout"
+  ]
+}
